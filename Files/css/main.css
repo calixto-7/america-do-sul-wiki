@@ -1,0 +1,297 @@
+/* ===================Começo dos códigos .css da página principal=================== */
+
+/* -----Estilização da aba de botões ("DÊ SEU FEEDBACK", "SOBRE" e "SUPORTE"----- */
+
+.topo {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.topo h1 {
+
+    margin: 0;
+    font-size: 32px;
+    color: white;
+}
+.aba-suporte {
+
+    display: flex;
+    gap: 40px;
+    padding: 12px;
+}
+.aba-suporte button {
+
+    padding: 8px 14px;
+    background: transparent;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+.aba-suporte button:hover {
+
+    background: #444;
+}
+
+/* -----Estilização dos textos----- */
+
+h1, h2, h3, h4, h5, h6 {
+
+    color: white;
+    font-family: Arial;
+    font-weight: 700;
+}
+p {
+
+    color: white;
+    font-family: Arial;
+    font-weight: normal;
+    font-size: 12px;
+}
+#texto-pagina-quiz {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#texto-topo {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* -----Estilização do site no geral----- */
+
+body {
+
+    background-color: #151515;
+    padding: 12px;
+}
+
+/* -----Estilização do botão "Quiz da América Latina"----- */
+
+#botao-pagina-quiz {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#btn-pagina-quiz {
+
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#btn-pagina-quiz:hover {
+
+    background-color:#252525
+}
+
+/* -----Estilização do botão "Voltar ao topo"----- */
+
+#botao-topo {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#btn-topo {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btn-topo:hover {
+
+    background-color: #252525;
+}
+
+/* -----Estilização da aba de atalhos dos países----- */
+
+.menu-atalhos {
+    
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    align-items: start;
+    gap: 40px;
+    padding: 20px;
+}
+
+.atalhos {
+    
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.atalhos button {
+
+    flex: 0 0 auto;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+.atalhos button:hover {
+    
+    opacity: 0.7;
+    text-decoration: underline; 
+}
+.imagem-mapa {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imagem-mapa img {
+
+    width: 265px;
+    margin: 0;
+}
+
+/* -----Estilização do rodapé do site----- */
+
+footer {
+
+    color: white;
+    font-family: Arial;
+}
+
+/* -----Estilização das seções dos países----- */
+
+.brasil {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.argentina {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.chile {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.peru {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.equador {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.colombia {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.guiana {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.guiana-francesa {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.suriname {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.uruguai {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.paraguai {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}
+.bolivia {
+
+    background-size: cover;
+    background-position: 25% 25%;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 12px 12px 2px 1px rgb(0 0 0 / 0.2);
+}

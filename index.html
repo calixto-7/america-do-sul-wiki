@@ -1,0 +1,217 @@
+<!--===================Começo dos códigos .html da página principal===================-->
+
+<!-------Estrutura básica do site------->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <title>América do Sul</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="Files/css/main.css">
+  </head>
+  <body>
+    <header class="topo">
+      <h1 id="titulo">🌍Tudo sobre a América do Sul🌍</h1>
+      <div class="aba-suporte">
+        <button type="button" id="btn-feedback" onclick="EmailFeedback()">
+          DÊ SEU FEEDBACK
+        </button>
+        <button type="button" id="btn-sobre" onclick="AbrirPaginaSobre()">
+          SOBRE
+        </button>
+        <button type="button" id="btn-suporte" onclick="EmailSuporte()">
+          SUPORTE
+        </button>
+      </div>
+    </header>
+    <hr>
+    <p>Essa página irá listar TODOS os países e suas capitais na América do Sul, além de um resumo sobre cada nação.</p>
+    <p>Segue abaixo vários atalhos para países específicos da página:</p>
+    <div class="menu-atalhos">
+      <div class="atalhos">
+        <button type="button" onclick="AtalhoBrasil()"> 
+          BRASIL
+        </button>
+        <button type="button" onclick="AtalhoArgentina()">
+          ARGENTINA
+        </button>
+        <button type="button" onclick="AtalhoChile()">
+          CHILE
+        </button>
+        <button type="button" onclick="AtalhoPeru()">
+          PERU
+        </button>
+        <button type="button" onclick="AtalhoEquador()">
+          EQUADOR
+        </button>
+        <button type="button" onclick="AtalhoColombia()">
+          COLÔMBIA
+        </button>
+        <button type="button" onclick="AtalhoGuiana()">
+          GUIANA
+        </button>
+        <button type="button" onclick="AtalhoGuianaFrancesa()">
+          GUIANA FRANCESA
+        </button>
+        <button type="button" onclick="AtalhoSuriname()">
+          SURINAME
+        </button>
+        <button type="button" onclick="AtalhoUruguai()">
+          URUGUAI
+        </button>
+        <button type="button" onclick="AtalhoParaguai()">
+          PARAGUAI
+        </button>
+        <button type="button" onclick="AtalhoBolivia()">
+          BOLÍVIA
+        </button>
+      </div>
+      <div class="imagem-mapa" id="imagem-mapa">
+        <img src="Assets/backgrounds/mapa américa do sul.png">
+      </div>
+    </div>
+    <hr>
+    <main id="conteudo-america-do-sul">
+      <h2 id="américa do sul">América do Sul</h2>
+      <p>América do Sul é um continente formado por 12 países e um território, marcado por grande diversidade cultural, étnica e linguística. Apesar de possuir abundância de recursos naturais, enfrenta fortes desigualdades sociais e desafios econômicos. Também abriga ecossistemas únicos e de extrema importância, como a <a href="https://pt.wikipedia.org/wiki/Amazônia" target="_blank">Floresta Amazônica</a>, os <a href="https://pt.wikipedia.org/wiki/Andes" target="_blank">Andes</a> e o <a href="https://pt.wikipedia.org/wiki/Pantanal" target="_blank">Pantanal</a>. Sua história é fortemente influenciada pela colonização europeia, que deixou marcas até os dias atuais. Hoje, a região busca maior integração e desenvolvimento sustentável diante de questões políticas e sociais.</p>
+      <p>Todos os países e suas capitais da América do Sul:</p>
+      <section class="brasil" id="brasil">
+        <ul>
+          <li>
+            <h3>Brasil</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa brasil.png">
+            <p>Sua capital é Brasília.</p>
+            <p>O Brasil é o maior país da América do Sul, conhecido por sua diversidade cultural, étnica e linguística. Possui vasta riqueza natural, incluindo a <a href="https://pt.wikipedia.org/wiki/Amazônia" target="_blank">Amazônia</a>, e uma economia baseada em agricultura, indústria e serviços. Apesar disso, enfrenta desafios como desigualdade social e problemas ambientais.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="argentina" id="argentina">
+        <ul>
+          <li>
+            <h3>Argentina</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa argentina.png">
+            <p>Sua capital é Buenos Aires.</p>
+            <p>A Argentina é o segundo maior país da América do Sul, com grande diversidade geográfica que inclui <a href="https://pt.wikipedia.org/wiki/Pampa" target="_blank">Pampas</a>, <a href="https://pt.wikipedia.org/wiki/Andes" target="_blank">Andes</a> e <a href="https://pt.wikipedia.org/wiki/Patagónia" target="_blank">Patagônia</a>. Sua economia se destaca pela agricultura, pecuária e produção de vinho. Culturalmente, é conhecida pelo <a href="https://pt.wikipedia.org/wiki/Tango" target="_blank">tango</a>, pela literatura e pela forte identidade nacional.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="chile" id="chile">
+        <ul>
+          <li>
+            <h3>Chile</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa chile.png">
+            <p>Sua capital é Santiago.</p>
+            <p>O Chile é um país localizado na América do Sul, com uma geografia estreita e longa entre a <a href="https://pt.wikipedia.org/wiki/Andes" target="_blank">Cordilheira dos Andes</a> e o <a href="https://pt.wikipedia.org/wiki/Oceano_Pac%C3%ADfico" target="_blank">Oceano Pacífico</a>. Possui uma economia estável e é conhecido por sua produção de <a href="https://pt.wikipedia.org/wiki/Cobre" target="_blank">cobre</a>, vinhos e frutos do mar. Politicamente, é uma <a href="https://pt.wikipedia.org/wiki/Rep%C3%BAblica_democr%C3%A1tica" target="_blank">república democrática</a> e tem passado por importantes transformações sociais e constitucionais nos últimos anos.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="peru" id="peru">
+        <ul>
+          <li>
+            <h3>Peru</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa peru.png">
+            <p>Sua capital é Lima.</p>
+            <p>O Peru é um país da América do Sul conhecido por sua rica herança cultural, incluindo o <a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Inca" target="_blank">Império Inca</a> e <a href="https://pt.wikipedia.org/wiki/Machu_Picchu" target="_blank">Machu Picchu</a>. Sua economia é baseada na mineração, agricultura e turismo. Politicamente, é uma república democrática, mas enfrenta desafios de instabilidade e corrupção.</p>        
+          </li>
+        </ul>
+      </section>
+      <section class="equador" id="equador">
+        <ul>
+          <li>
+            <h3>Equador</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa equador.png">
+            <p>Sua capital é Quito.</p>
+            <p>O Equador é um país da América do Sul cortado pela <a href="https://pt.wikipedia.org/wiki/Linha_do_equador" target="_blank">Linha do Equador</a> , com grande diversidade geográfica, incluindo <a href="https://pt.wikipedia.org/wiki/Andes" target="_blank">Andes</a>, <a href="https://pt.wikipedia.org/wiki/Amazônia" target="_blank">floresta amazônica</a> e <a href="https://pt.wikipedia.org/wiki/Gal%C3%A1pagos" target="_blank">Ilhas Galápagos</a>. Sua economia se baseia no petróleo, agricultura e turismo. É uma <a href="https://pt.wikipedia.org/wiki/Rep%C3%BAblica_democr%C3%A1tica" target="_blank">república democrática</a>, mas enfrenta desafios sociais e políticos frequentes.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="colombia" id="colombia">
+        <ul>
+          <li>
+            <h3>Colômbia</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa colômbia.png">
+            <p>Sua capital é Bogotá.</p>
+            <p>A Colômbia é um país da América do Sul com grande diversidade cultural, geográfica e ecológica, destacando-se pelas regiões andinas, amazônicas e caribenhas. Sua economia é impulsionada pelo petróleo, café, flores e mineração. Apesar de avanços na segurança, ainda enfrenta desafios ligados à violência, <a href="https://pt.wikipedia.org/wiki/Narcotr%C3%A1fico" target="_blank">narcotráfico</a> e desigualdade social.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="guiana" id="guiana">
+        <ul>
+          <li>
+            <h3>Guiana</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa guiana.png">
+            <p>Sua capital é Georgetown.</p>
+            <p>A Guiana é um país localizado na costa norte da América do Sul, conhecido por suas florestas tropicais e rica biodiversidade. Sua economia baseia-se na mineração, especialmente de ouro e <a href="https://pt.wikipedia.org/wiki/Bauxita" target="_blank">bauxita</a>, e mais recentemente no petróleo offshore. Com influências culturais africanas, indianas e indígenas, é o único país sul-americano de língua oficial inglesa.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="guiana-francesa" id="guiana-francesa">
+        <ul>
+          <li>
+            <h3>Guiana Francesa</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa guiana francesa.png">
+            <p>Sua capital é Caiena.</p>
+            <p>A Guiana Francesa é um território ultramarino da França localizado na América do Sul, fazendo fronteira com o Brasil e o Suriname. Sua economia depende fortemente do apoio financeiro da França, além do <a href="https://pt.wikipedia.org/wiki/Centro_Espacial_da_Guiana" target="_blank">Centro Espacial de Kourou</a>, importante para lançamentos europeus. A população é diversa, com influências indígenas, africanas, europeias e asiáticas.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="suriname" id="suriname">
+        <ul>
+          <li>
+            <h3>Suriname</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa suriname.png">
+            <p>Sua capital é Paramaribo.</p>
+            <p>O Suriname é um pequeno país localizado no norte da América do Sul, com grande diversidade étnica e cultural, influências indígenas, africanas, indianas, javanesas e europeias. Sua economia é baseada na mineração, especialmente de ouro e <a href="https://pt.wikipedia.org/wiki/Bauxita" target="_blank">bauxita</a>, além da produção de petróleo. É o único país sul-americano de língua oficial neerlandesa (holandês).</p>
+          </li>
+        </ul>
+      </section>
+      <section class="uruguai" id="uruguai">
+        <ul>
+          <li>
+            <h3>Uruguai</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa uruguai.png">
+            <p>Sua capital é Montevidéu.</p>
+            <p>O Uruguai é um país da América do Sul conhecido por sua estabilidade política, alto índice de desenvolvimento humano e forte <a href="https://pt.wikipedia.org/wiki/Democracia" target="_blank">democracia</a>. Sua economia é baseada na <a href="https://pt.wikipedia.org/wiki/Agropecu%C3%A1ria" target="_blank">agropecuária</a>, exportação de carne e <a href="https://pt.wikipedia.org/wiki/Soja" target="_blank">soja</a>, além do setor de serviços. Possui políticas sociais avançadas e uma população majoritariamente urbana.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="paraguai" id="paraguai">
+        <ul>
+          <li>
+            <h3>Paraguai</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa paraguai.png">
+            <p>Sua capital é Assunção.</p>
+            <p>O Paraguai é um país da América do Sul, sem saída para o mar, com economia baseada na agricultura, especialmente <a href="" target="_blank">soja</a>, e na geração de energia <a href="https://pt.wikipedia.org/wiki/Usina_hidrel%C3%A9trica" target="_blank">hidrelétrica</a>. Possui uma população bilíngue, que fala espanhol e <a href="https://pt.wikipedia.org/wiki/L%C3%ADngua_guarani" target="_blank">guarani</a>, refletindo sua rica herança cultural. Enfrenta desafios sociais e econômicos, apesar de crescimento nos últimos anos.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="bolivia" id="bolivia">
+        <ul>
+          <li>
+            <h3>Bolívia</h3>
+            <img class="img" src="Assets/mapas-de-paises/mapa bolívia.png">
+            <p>Suas capitais são La Paz e Sucre.</p>
+            <p>A Bolívia é um país da América do Sul sem saída para o mar, conhecido por sua rica diversidade cultural e geográfica, que inclui partes da <a href="https://pt.wikipedia.org/wiki/Andes" target="_blank">Cordilheira dos Andes</a> e da <a href="https://pt.wikipedia.org/wiki/Amazônia" target="_blank">Amazônia</a>. Sua capital administrativa é La Paz, e a constitucional é Sucre.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <hr>
+    <p id="texto-pagina-quiz">Agora teste seus conhecimentos novos com um quiz da América Latina:</p>
+    <div id="botao-pagina-quiz">
+      <button type="button" onclick="PaginaQuiz()" id="btn-pagina-quiz">
+        Quiz da América Latina
+      </button>
+    </div>
+    <p id="texto-topo">Botão de acesso direto ao topo da página:</p>
+    <div id="botao-topo">
+      <button type="button" onclick="VoltarAoTopo()" id="btn-topo">
+        Voltar ao topo
+      </button>
+    </div>
+    <footer>
+      **Este site foi programado a fim de estudos
+    </footer>
+    <script src="Files/js/main.js"></script>
+  </body>
+</html>

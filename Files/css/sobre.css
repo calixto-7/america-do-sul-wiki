@@ -1,0 +1,48 @@
+/* ===================Começo dos códigos .css da página ""=================== */
+
+/* -----Estilização dos textos----- */
+
+h1, h2, h3, h4, h5, h6 {
+
+    color: white;
+    font-family: Arial;
+    font-weight: 700;
+}
+p {
+
+    color: white;
+    font-family: Arial;
+    font-weight: normal;
+    font-size: 12px;
+}
+
+/* -----Estilização do site no geral----- */
+
+body {
+
+    background-color: #151515;
+    padding: 12px;
+}
+#secao4 ul li {
+
+    font-family: Arial;
+    font-weight: normal;
+    font-size: 12px;
+    color: white;
+    padding-bottom: 4px;
+}
+#btn-voltar {
+
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#btn-voltar:hover {
+
+    background-color: #252525;
+}

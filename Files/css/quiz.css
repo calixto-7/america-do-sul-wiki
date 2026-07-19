@@ -1,0 +1,91 @@
+/* ===================Começo dos códigos .css da página ""=================== */
+
+/* -----Estilização dos textos----- */
+
+h1, h2, h3, h4, h5, h6 {
+
+    color: white;
+    font-family: Arial;
+    font-weight: 700;
+}
+p {
+
+    color: white;
+    font-family: Arial;
+    font-weight: normal;
+    font-size: 12px;
+}
+#texto-quiz {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#texto-voltar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* -----Estilização do site no geral----- */
+
+body {
+
+    background-color: #151515;
+    padding: 12px;
+}
+#titulo {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* -----Estilização do botão "Começar o quiz"----- */
+
+#btn-quiz {
+
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#btn-quiz:hover {
+
+    background-color: #252525;
+}
+#botaoquiz {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* -----Estilização do botão "Voltar ao site"----- */
+
+#btn-voltar {
+
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#btn-voltar:hover {
+
+    background-color: #252525;
+}
+#botaovoltar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

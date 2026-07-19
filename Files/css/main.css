@@ -299,6 +299,7 @@ footer {
 /* -----Estilização da caixa de aviso inicial----- */
 
 #aviso {
+
     position: fixed;
     top: 0;
     left: 0;
@@ -309,21 +310,26 @@ footer {
     justify-content: center;
     align-items: center;
 }
-
 .caixa-aviso {
-    background: white;
+
+    background: #151515;
     padding: 25px;
     border-radius: 10px;
     text-align: center;
-    width: 300px;
+    width: 500px;
     font-family: Arial, sans-serif;
 }
-
 .caixa-aviso button {
+
     padding: 10px 25px;
     border: none;
     border-radius: 5px;
     background: #007bff;
     color: white;
     cursor: pointer;
+}
+.caixa-aviso p {
+
+    line-height: 1.5;
+    font-size: 14.5px;
 }

@@ -110,3 +110,9 @@
         behavior: "smooth"
     })
   }
+//
+//-----Configuração da função "fecharAviso()"-----//
+//
+  function fecharAviso() {
+    document.getElementById("aviso").style.display = "none";
+  }

@@ -30,7 +30,7 @@
     });
   }
   function AbrirPaginaSobre(){
-      window.open("Files/html/sobre.html", "_blank")
+      window.open("../html/sobre.html", "_blank")
   }
 //
 //-----Configuração da função "VoltarAoTopo()"-----//
@@ -45,7 +45,7 @@
 //-----Configuração da função "PaginaQuiz()"-----//
 //
   function PaginaQuiz(){
-    window.open("Files/html/quiz.html", "_blank")
+    window.open("../html/quiz.html", "_blank")
   }
 //
 //-----Configuração dos atalhos de países-----//

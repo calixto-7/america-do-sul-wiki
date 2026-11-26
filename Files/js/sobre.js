@@ -3,10 +3,10 @@
 //
   function voltar() {
     if (window.opener) {
-      window.opener.location.href = "main.html";
+      window.opener.location.href = "../html/main.html";
       window.close();
     } 
     else {
-      window.location.href = "main.html";
+      window.location.href = "../html/main.html";
     }
   }

@@ -2,35 +2,31 @@
 //-----Configuração dos botões da aba de "DÊ SEU FEEDBACK", "SOBRE" e "SUPORTE"-----//
 //
   function EmailSuporte() {
-    document.getElementById("btn-suporte").addEventListener("click", function () {
-      const email = "raphaelsoares979@gmail.com";
-      const assunto = "Ajuda - Site Tudo Sobre a América do Sul";
-      const mensagem = "Olá,%0D%0A%0D%0APreciso de ajuda com o site.";
+    const email = "raphaelsoares979@gmail.com";
+    const assunto = "Ajuda - Site Tudo Sobre a América do Sul";
+    const mensagem = "Olá,\n\nPreciso de ajuda com o site.";
 
-      const mailto =
-        "mailto:" + email +
-        "?subject=" + encodeURIComponent(assunto) +
-        "&body=" + mensagem;
+    const mailto =
+      "mailto:" + email +
+      "?subject=" + encodeURIComponent(assunto) +
+      "&body=" + encodeURIComponent(mensagem);
 
-      window.open(mailto, "_blank")
-    });
+    window.location.href = mailto;
   }
   function EmailFeedback() {
-    document.getElementById("btn-feedback").addEventListener("click", function () {
-      const email = "raphaelsoares979@gmail.com";
-      const assunto = "Feedback - Site Tudo Sobre a América do Sul";
-      const mensagem = "Olá,%0D%0A%0D%0AGostaria de deixar o seguinte feedback sobre o site.";
+    const email = "raphaelsoares979@gmail.com";
+    const assunto = "Feedback - Site Tudo Sobre a América do Sul";
+    const mensagem = "Olá,\n\nGostaria de deixar o seguinte feedback sobre o site.";
 
-      const mailto =
-        "mailto:" + email +
-        "?subject=" + encodeURIComponent(assunto) +
-        "&body=" + mensagem;
+    const mailto =
+      "mailto:" + email +
+      "?subject=" + encodeURIComponent(assunto) +
+      "&body=" + encodeURIComponent(mensagem);
 
-      window.open(mailto, "_blank")
-    });
+    window.location.href = mailto;
   }
   function AbrirPaginaSobre(){
-      window.open("Files/html/sobre.html", "_blank");
+    window.open("Files/html/sobre.html", "_blank");
   }
 //
 //-----Configuração da função "VoltarAoTopo()"-----//
